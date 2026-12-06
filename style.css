@@ -1,0 +1,103 @@
+body {
+    margin: 0;
+    padding: 0;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+}
+
+img.p2-left {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 50vw;
+    height: 100vh;
+}
+
+img.p2-right {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 50vw;
+    height: 100vh;
+}
+
+img.left-top {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 50vw;
+    height: 50vh;
+}
+
+img.left-bottom {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 50vw;
+    height: 50vh;
+}
+
+img.right {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 50vw;
+    height: 100vh;
+}
+
+img.right-top {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 50vw;
+    height: 50vh;
+}
+
+img.right-bottom {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 50vw;
+    height: 50vh;
+}
+
+img.left-bottom-left {
+    position: absolute;
+    top: 50vh;
+    left: 0;
+    width: 25vw;
+    height: 50vh;
+}
+
+img.left-bottom-left2 {
+    position: absolute;
+    top: 50vh;
+    left: 0vw;
+    width: 12.5vw;
+    height: 50vh;
+}
+
+img.left-bottom-left3 {
+    position: absolute;
+    top: 50vh;
+    left: 0vw;
+    width: 6.25vw;
+    height: 50vh;
+}
+
+img.left-bottom-left4 {
+    position: absolute;
+    top: 50vh;
+    left: 0vw;
+    width: 3.125vw;
+    height: 50vh;
+}
+
+img.right-top-right {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 25vw;
+    height: 50vh;
+}
